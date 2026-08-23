@@ -1,7 +1,6 @@
 # Hi there, I'm Lê Ngọc Vân Anh 👋
 
 🎓 **IT Student @ HCMUTE** (Ho Chi Minh City University of Technology and Education)  
-🌱 Passionate about **Data Structures, Algorithms**, and building useful software tools.
 
 ---
 
@@ -49,6 +48,4 @@
 ---
 
 ### 📫 Connect with Me
-
-- **LinkedIn:** [linkedin.com/in/YOUR_LINKEDIN](https://linkedin.com) *(Cập nhật link của bạn)*
-- **Email:** your.email@example.com
+- **Email:** lengocvananh1810@gmail.com
