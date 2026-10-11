@@ -34,7 +34,7 @@
 
 📁 Featured Projects & Highlights
 
-* 🃏 **TOEIC Flashcard Web App:** Interactive web application for learning vocabulary, featuring smart review cycles and milestone-tracking for the 790+ goal.
+* 🃏 **TOEIC Flashcard Web App:** Interactive web application for learning vocabulary, featuring smart review cycles and milestone-tracking for the goal.
 * 🤖 **Collaborative Robot Assistant:** Team project focusing on smart assistant workflows, handling system modules, and integrating conversational automation logic.
 * 🎮 **RPG Study Tracker:** Gamified productivity web app designed to turn study sessions and habits into leveling-up RPG quests.
 * 🕹️ **C++ Game Engine & Logic Lab:** Collection of logic-heavy game implementations:
