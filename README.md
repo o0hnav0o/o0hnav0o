@@ -32,12 +32,15 @@
 
 ---
 
-### 📂 Featured Projects & Highlights
+📁 Featured Projects & Highlights
 
-- 🎮 **RPG Study Tracker:** A gamified productivity web app designed to turn study sessions into leveling-up quests.
-- 🧩 **Sudoku Solver & Validator:** C++ console application applying matrix operations and backtracking logic.
-- 💣 **Minefield Radar:** Grid-based algorithm analyzing proximity states and matrix traversal.
-- 🎒 **Optimization & Heuristics:** Implementations of Greedy Algorithms, Knapsack problems, and Shortest Path logic.
+* 🃏 **TOEIC Flashcard Web App:** Interactive web application for learning vocabulary, featuring smart review cycles and milestone-tracking for the 790+ goal.
+* 🤖 **Collaborative Robot Assistant:** Team project focusing on smart assistant workflows, handling system modules, and integrating conversational automation logic.
+* 🎮 **RPG Study Tracker:** Gamified productivity web app designed to turn study sessions and habits into leveling-up RPG quests.
+* 🕹️ **C++ Game Engine & Logic Lab:** Collection of logic-heavy game implementations:
+  - **UNO & Card Games:** Built turn-based state machines, deck shuffling, and multiplayer rule-validation logic.
+  - **Sudoku Solver:** Applied recursive backtracking and matrix constraint satisfaction algorithms.
+  - **Minesweeper (Minefield Radar):** Implemented 2D grid traversal, coordinate mapping, and proximity cascade reveals.
 
 ---
 
