@@ -34,13 +34,14 @@
 
 📁 Featured Projects & Highlights
 
-* 🃏 **TOEIC Flashcard Web App:** Interactive web application for learning vocabulary, featuring smart review cycles and milestone-tracking for the goal.
-* 🤖 **Collaborative Robot Assistant:** Team project focusing on smart assistant workflows, handling system modules, and integrating conversational automation logic.
-* 🎮 **RPG Study Tracker:** Gamified productivity web app designed to turn study sessions and habits into leveling-up RPG quests.
-* 🕹️ **C++ Game Engine & Logic Lab:** Collection of logic-heavy game implementations:
-  - **UNO & Card Games:** Built turn-based state machines, deck shuffling, and multiplayer rule-validation logic.
-  - **Sudoku Solver:** Applied recursive backtracking and matrix constraint satisfaction algorithms.
-  - **Minesweeper (Minefield Radar):** Implemented 2D grid traversal, coordinate mapping, and proximity cascade reveals.
+* 🖐️ **Hand Gesture Controller:** Computer vision application mapping real-time hand landmarks and gestures to trigger system/app controls.
+* 🤖 **Collaborative Robot Assistant:** Team-based project developing smart assistant workflows, modular system communication, and automation tasks.
+* 🃏 **TOEIC Flashcard Web App:** Interactive web application for vocabulary retention, featuring spaced repetition cycles and test-prep progress tracking.
+* 🎮 **RPG Study Tracker:** Gamified task & study management platform turning daily routines into leveling-up RPG quests.
+* 🕹️ **C++ Logic & Game Suite:**
+  - **Uno & Card Games:** Turn-based state machines, deck mechanics, and multiplayer rule validation.
+  - **Sudoku Solver:** Matrix constraint satisfaction using recursive backtracking.
+  - **Minesweeper:** 2D grid proximity detection and cascade-reveal traversal algorithms.
 
 ---
 
