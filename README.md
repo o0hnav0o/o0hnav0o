@@ -1,6 +1,6 @@
 # Hi there, I'm Lê Ngọc Vân Anh 👋
 
-🎓 **IT Student @ HCMUTE** (Ho Chi Minh City University of Technology and engineering)  
+🎓 **IT Student @ HCMUTE** (Ho Chi Minh City University of Technology and Engineering)  
 
 ---
 
