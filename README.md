@@ -1,15 +1,17 @@
 # Hi there, I'm Lê Ngọc Vân Anh 👋
 
-🎓 **IT Student @ HCMUTE** (Ho Chi Minh City University of Technology and Education)  
+🎓 **IT Student @ HCMUTE** (Ho Chi Minh City University of Technology and engineering)  
 
 ---
 
 ### 🚀 About Me
 
-- 💻 **Core Focus:** C/C++, Algorithms & Data Structures, Problem Solving (LeetCode).
-- 🛠️ **Exploring:** Web Development (Frontend & Tooling) & Python for automation.
-- 🎯 **Current Goals:** Sharpening problem-solving skills, mastering backend fundamentals, and achieving TOEIC milestones.
-- 📌 **Fun Fact:** Love turning logical puzzles, math problems, and game mechanics into clean, functional code.
+- 💻 **Core:** Data Structures, Algorithms, C/C++, OOP.
+- 🛠️ **Tools & Learning:** Python (Data Science stack), Conda, Git, Frontend basics.
+- 🤖 **Exploring AI:** Diving into AI/ML fundamentals, intelligent agents & data-driven problem solving.
+- 🎯 **Milestones:** Building solid software engineering roots & mastering technical English.
+- 📌 **Motto:** Clean code, sound logic, and continuous learning.
+
 
 ---
 
