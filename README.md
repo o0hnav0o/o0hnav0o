@@ -6,8 +6,8 @@
 
 ### About Me
 
--  **Core:** Data Structures, Algorithms, C/C++, OOP.
--  **Tools & Learning:** Python (Data Science stack), Conda, Git, Frontend basics.
+-  **Core:** Data Structures, Algorithms, C++.
+-  **Tools & Learning:** OOP, Python, Conda, Git, Frontend basics.
 -  **Exploring AI:** Diving into AI/ML fundamentals, intelligent agents & data-driven problem solving.
 -  **Milestones:** Building solid software engineering roots & mastering technical English.
 -  **Motto:** Clean code, sound logic, and continuous learning.
@@ -37,12 +37,6 @@
 *  **Hand Gesture Controller:** Computer vision application mapping real-time hand landmarks and gestures to trigger system/app controls.
 *  **Collaborative Robot Assistant:** Team-based project developing smart assistant workflows, modular system communication, and automation tasks.
 *  **TOEIC Flashcard Web App:** Interactive web application for vocabulary retention, featuring spaced repetition cycles and test-prep progress tracking.
-*  **RPG Study Tracker:** Gamified task & study management platform turning daily routines into leveling-up RPG quests.
-*  **C++ Logic & Game Suite:**
-  - **Uno & Card Games:** Turn-based state machines, deck mechanics, and multiplayer rule validation.
-  - **Sudoku Solver:** Matrix constraint satisfaction using recursive backtracking.
-  - **Minesweeper:** 2D grid proximity detection and cascade-reveal traversal algorithms.
-
 ---
 
 
