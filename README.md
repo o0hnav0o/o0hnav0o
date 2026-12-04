@@ -6,29 +6,10 @@
 
 ### About Me
 
--  **Core:** Data Structures, Algorithms, C++.
--  **Tools & Learning:** OOP, Python, Conda, Git, Frontend basics.
+-  **Core:** Data Structures, Algorithms, C++, OOP, Python, Conda, Git, Frontend basics.
 -  **Exploring AI:** Diving into AI/ML fundamentals, intelligent agents & data-driven problem solving.
 -  **Milestones:** Building solid software engineering roots & mastering technical English.
 -  **Motto:** Clean code, sound logic, and continuous learning.
-
-
----
-
-###  Tech Stack & Tools
-
-**Languages & Core:**
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-
-**Tools & Environments:**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Miniconda](https://img.shields.io/badge/Conda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
 
 ---
 
